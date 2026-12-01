@@ -1,4 +1,4 @@
-👨‍💻 Computer Engineering student at Wrocław University of Science and Technology 🎓
+👨‍💻 Computer Engineering and Trusted Artificial intelligence graduate at Wrocław University of Science and Technology 🎓
 
 🌐 .NET Developer passionate about crafting efficient solutions and enhancing user experiences 🚀
 
